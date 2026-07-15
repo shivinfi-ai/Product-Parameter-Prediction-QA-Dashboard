@@ -1,0 +1,16 @@
+# Caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Datasets and Outputs (exclude heavy files)
+test.csv
+predictions_result.csv
+
+# Locally downloaded image cache
+image_cache/
+
+# Virtual Environments
+venv/
+.venv/
+env/
